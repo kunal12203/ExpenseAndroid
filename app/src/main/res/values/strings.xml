@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- Permissions -->
+    <string name="permission_sms_title">SMS Permission Required</string>
+    <string name="permission_sms_message">This app needs SMS permission to automatically detect bank transactions and help you track expenses.</string>
+    <string name="permission_notification_title">Notification Permission</string>
+    <string name="permission_notification_message">Enable notifications to get instant alerts when transactions are detected.</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Expenses</string>
+    <string name="tab_all">All</string>
+    <string name="tab_pending">Pending</string>
+    <string name="tab_trash">Trash</string>
+
+    <!-- Categories -->
+    <string name="category_salary">Salary</string>
+    <string name="category_invested">Invested</string>
+    <string name="category_clothes">Clothes/wear</string>
+    <string name="category_entertainment">Entertainment/food</string>
+    <string name="category_travel">Travel</string>
+    <string name="category_groceries">Groceries</string>
+    <string name="category_necessity">Necessity (appliances)</string>
+    <string name="category_subscriptions">Subscriptions</string>
+    <string name="category_received">Received/oldbill</string>
+    <string name="category_miscellaneous">Miscellaneous</string>
+    <string name="category_supplements">Supplements</string>
+    <string name="category_productive">Productive/fee</string>
+    <string name="category_emergency">Emergency Fund</string>
+    <string name="category_home">Home</string>
+    <string name="category_home_grocery">Home Grocery</string>
+    <string name="category_trips">Trips</string>
+    <string name="category_rent">Rent</string>
+    <string name="category_startup">Startup</string>
+
+    <!-- Common -->
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="add">Add</string>
+    <string name="filter">Filter</string>
+    <string name="search">Search</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Transaction Alerts</string>
+    <string name="notification_channel_description">Notifications for detected bank transactions</string>
+    <string name="notification_transaction_detected">Transaction Detected</string>
+</resources>
